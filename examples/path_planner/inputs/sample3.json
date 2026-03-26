@@ -1,0 +1,4049 @@
+{
+    "codec_version": 1,
+    "map": {
+        "boundary": {
+            "codec_version": 1,
+            "data": {
+                "vertices": [
+                    {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    {
+                        "x": 100.0,
+                        "y": 0.0
+                    },
+                    {
+                        "x": 100.0,
+                        "y": 50.0
+                    },
+                    {
+                        "x": 40.0,
+                        "y": 50.0
+                    },
+                    {
+                        "x": 40.0,
+                        "y": 120.0
+                    },
+                    {
+                        "x": 0.0,
+                        "y": 120.0
+                    }
+                ]
+            },
+            "type": "polygon"
+        },
+        "fiducials": [],
+        "field_access": {
+            "id": 2,
+            "r": 0.01,
+            "x": 2.5,
+            "y": 0.0
+        },
+        "metadata": {
+            "codec_version": 1,
+            "headland_width": 2.5,
+            "inflation_radius": 1.5,
+            "name": "sample3",
+            "row_spacing": 1.0,
+            "type": "coverage",
+            "units": {
+                "angle": "radian",
+                "flow_rate": "m^3/s",
+                "length": "meter",
+                "speed": "m/s"
+            }
+        },
+        "obstacles": null,
+        "origin": {
+            "alt": 210.0,
+            "lat": 12.212,
+            "lon": 17.1233
+        },
+        "overlays": null,
+        "path_layer": {
+            "coverage_regions": [
+                {
+                    "connecting_paths": [],
+                    "coverage_paths": [
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 46.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 46.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 5,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                3,
+                                4
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 45.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 45.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 8,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                6,
+                                7
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 44.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 44.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 11,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                9,
+                                10
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 43.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 43.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 14,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                12,
+                                13
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 42.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 42.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 17,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                15,
+                                16
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 41.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 41.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 20,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                18,
+                                19
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 40.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 40.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 23,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                21,
+                                22
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 39.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 39.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 26,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                24,
+                                25
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 38.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 38.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 29,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                27,
+                                28
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 37.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 37.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 32,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                30,
+                                31
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 36.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 36.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 35,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                33,
+                                34
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 35.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 35.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 38,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                36,
+                                37
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 34.99999999
+                                    },
+                                    {
+                                        "x": 71.5,
+                                        "y": 34.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 41,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                39,
+                                40
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 58.5,
+                                        "y": 34.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 34.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 44,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                42,
+                                43
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 33.99999999
+                                    },
+                                    {
+                                        "x": 71.5,
+                                        "y": 33.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 47,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                45,
+                                46
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 58.5,
+                                        "y": 33.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 33.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 50,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                48,
+                                49
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 32.99999999
+                                    },
+                                    {
+                                        "x": 71.5,
+                                        "y": 32.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 53,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                51,
+                                52
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 58.5,
+                                        "y": 32.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 32.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 56,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                54,
+                                55
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 31.99999999
+                                    },
+                                    {
+                                        "x": 71.5,
+                                        "y": 31.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 59,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                57,
+                                58
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 58.5,
+                                        "y": 31.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 31.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 62,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                60,
+                                61
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 30.99999999
+                                    },
+                                    {
+                                        "x": 71.5,
+                                        "y": 30.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 65,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                63,
+                                64
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 58.5,
+                                        "y": 30.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 30.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 68,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                66,
+                                67
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 29.99999999
+                                    },
+                                    {
+                                        "x": 71.5,
+                                        "y": 29.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 71,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                69,
+                                70
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 58.5,
+                                        "y": 29.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 29.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 74,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                72,
+                                73
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 28.99999999
+                                    },
+                                    {
+                                        "x": 71.5,
+                                        "y": 28.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 77,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                75,
+                                76
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 58.5,
+                                        "y": 28.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 28.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 80,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                78,
+                                79
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 27.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 27.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 83,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                81,
+                                82
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 26.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 26.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 86,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                84,
+                                85
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 25.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 25.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 89,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                87,
+                                88
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 24.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 24.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 92,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                90,
+                                91
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 23.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 23.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 95,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                93,
+                                94
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 22.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 22.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 98,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                96,
+                                97
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 21.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 21.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 101,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                99,
+                                100
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 20.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 20.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 104,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                102,
+                                103
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 19.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 19.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 107,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                105,
+                                106
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 18.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 18.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 110,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                108,
+                                109
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 17.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 17.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 113,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                111,
+                                112
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 16.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 16.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 116,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                114,
+                                115
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 15.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 15.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 119,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                117,
+                                118
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 14.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 14.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 122,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                120,
+                                121
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 13.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 13.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 125,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                123,
+                                124
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 12.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 12.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 128,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                126,
+                                127
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 11.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 11.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 131,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                129,
+                                130
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 10.99999999
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 10.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 134,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                132,
+                                133
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 9.99999998999998
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 9.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 137,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                135,
+                                136
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 8.99999998999998
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 8.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 140,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                138,
+                                139
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 7.99999998999998
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 7.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 143,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                141,
+                                142
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 6.99999998999998
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 6.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 146,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                144,
+                                145
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 5.99999998999998
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 5.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 149,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                147,
+                                148
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 4.99999998999998
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 4.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 152,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                150,
+                                151
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 3.99999998999998
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 3.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 155,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                153,
+                                154
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 97.5,
+                                        "y": 2.99999998999998
+                                    },
+                                    {
+                                        "x": 2.5,
+                                        "y": 2.99999999
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 158,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                156,
+                                157
+                            ]
+                        }
+                    ],
+                    "coverage_waypoints": [
+                        {
+                            "id": 3,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 46.99999999
+                        },
+                        {
+                            "id": 4,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 46.99999999
+                        },
+                        {
+                            "id": 6,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 45.99999999
+                        },
+                        {
+                            "id": 7,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 45.99999999
+                        },
+                        {
+                            "id": 9,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 44.99999999
+                        },
+                        {
+                            "id": 10,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 44.99999999
+                        },
+                        {
+                            "id": 12,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 43.99999999
+                        },
+                        {
+                            "id": 13,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 43.99999999
+                        },
+                        {
+                            "id": 15,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 42.99999999
+                        },
+                        {
+                            "id": 16,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 42.99999999
+                        },
+                        {
+                            "id": 18,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 41.99999999
+                        },
+                        {
+                            "id": 19,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 41.99999999
+                        },
+                        {
+                            "id": 21,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 40.99999999
+                        },
+                        {
+                            "id": 22,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 40.99999999
+                        },
+                        {
+                            "id": 24,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 39.99999999
+                        },
+                        {
+                            "id": 25,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 39.99999999
+                        },
+                        {
+                            "id": 27,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 38.99999999
+                        },
+                        {
+                            "id": 28,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 38.99999999
+                        },
+                        {
+                            "id": 30,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 37.99999999
+                        },
+                        {
+                            "id": 31,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 37.99999999
+                        },
+                        {
+                            "id": 33,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 36.99999999
+                        },
+                        {
+                            "id": 34,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 36.99999999
+                        },
+                        {
+                            "id": 36,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 35.99999999
+                        },
+                        {
+                            "id": 37,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 35.99999999
+                        },
+                        {
+                            "id": 39,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 34.99999999
+                        },
+                        {
+                            "id": 40,
+                            "r": 0.01,
+                            "x": 71.5,
+                            "y": 34.99999999
+                        },
+                        {
+                            "id": 42,
+                            "r": 0.01,
+                            "x": 58.5,
+                            "y": 34.99999999
+                        },
+                        {
+                            "id": 43,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 34.99999999
+                        },
+                        {
+                            "id": 45,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 33.99999999
+                        },
+                        {
+                            "id": 46,
+                            "r": 0.01,
+                            "x": 71.5,
+                            "y": 33.99999999
+                        },
+                        {
+                            "id": 48,
+                            "r": 0.01,
+                            "x": 58.5,
+                            "y": 33.99999999
+                        },
+                        {
+                            "id": 49,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 33.99999999
+                        },
+                        {
+                            "id": 51,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 32.99999999
+                        },
+                        {
+                            "id": 52,
+                            "r": 0.01,
+                            "x": 71.5,
+                            "y": 32.99999999
+                        },
+                        {
+                            "id": 54,
+                            "r": 0.01,
+                            "x": 58.5,
+                            "y": 32.99999999
+                        },
+                        {
+                            "id": 55,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 32.99999999
+                        },
+                        {
+                            "id": 57,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 31.99999999
+                        },
+                        {
+                            "id": 58,
+                            "r": 0.01,
+                            "x": 71.5,
+                            "y": 31.99999999
+                        },
+                        {
+                            "id": 60,
+                            "r": 0.01,
+                            "x": 58.5,
+                            "y": 31.99999999
+                        },
+                        {
+                            "id": 61,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 31.99999999
+                        },
+                        {
+                            "id": 63,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 30.99999999
+                        },
+                        {
+                            "id": 64,
+                            "r": 0.01,
+                            "x": 71.5,
+                            "y": 30.99999999
+                        },
+                        {
+                            "id": 66,
+                            "r": 0.01,
+                            "x": 58.5,
+                            "y": 30.99999999
+                        },
+                        {
+                            "id": 67,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 30.99999999
+                        },
+                        {
+                            "id": 69,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 29.99999999
+                        },
+                        {
+                            "id": 70,
+                            "r": 0.01,
+                            "x": 71.5,
+                            "y": 29.99999999
+                        },
+                        {
+                            "id": 72,
+                            "r": 0.01,
+                            "x": 58.5,
+                            "y": 29.99999999
+                        },
+                        {
+                            "id": 73,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 29.99999999
+                        },
+                        {
+                            "id": 75,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 28.99999999
+                        },
+                        {
+                            "id": 76,
+                            "r": 0.01,
+                            "x": 71.5,
+                            "y": 28.99999999
+                        },
+                        {
+                            "id": 78,
+                            "r": 0.01,
+                            "x": 58.5,
+                            "y": 28.99999999
+                        },
+                        {
+                            "id": 79,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 28.99999999
+                        },
+                        {
+                            "id": 81,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 27.99999999
+                        },
+                        {
+                            "id": 82,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 27.99999999
+                        },
+                        {
+                            "id": 84,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 26.99999999
+                        },
+                        {
+                            "id": 85,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 26.99999999
+                        },
+                        {
+                            "id": 87,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 25.99999999
+                        },
+                        {
+                            "id": 88,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 25.99999999
+                        },
+                        {
+                            "id": 90,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 24.99999999
+                        },
+                        {
+                            "id": 91,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 24.99999999
+                        },
+                        {
+                            "id": 93,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 23.99999999
+                        },
+                        {
+                            "id": 94,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 23.99999999
+                        },
+                        {
+                            "id": 96,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 22.99999999
+                        },
+                        {
+                            "id": 97,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 22.99999999
+                        },
+                        {
+                            "id": 99,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 21.99999999
+                        },
+                        {
+                            "id": 100,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 21.99999999
+                        },
+                        {
+                            "id": 102,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 20.99999999
+                        },
+                        {
+                            "id": 103,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 20.99999999
+                        },
+                        {
+                            "id": 105,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 19.99999999
+                        },
+                        {
+                            "id": 106,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 19.99999999
+                        },
+                        {
+                            "id": 108,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 18.99999999
+                        },
+                        {
+                            "id": 109,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 18.99999999
+                        },
+                        {
+                            "id": 111,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 17.99999999
+                        },
+                        {
+                            "id": 112,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 17.99999999
+                        },
+                        {
+                            "id": 114,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 16.99999999
+                        },
+                        {
+                            "id": 115,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 16.99999999
+                        },
+                        {
+                            "id": 117,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 15.99999999
+                        },
+                        {
+                            "id": 118,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 15.99999999
+                        },
+                        {
+                            "id": 120,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 14.99999999
+                        },
+                        {
+                            "id": 121,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 14.99999999
+                        },
+                        {
+                            "id": 123,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 13.99999999
+                        },
+                        {
+                            "id": 124,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 13.99999999
+                        },
+                        {
+                            "id": 126,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 12.99999999
+                        },
+                        {
+                            "id": 127,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 12.99999999
+                        },
+                        {
+                            "id": 129,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 11.99999999
+                        },
+                        {
+                            "id": 130,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 11.99999999
+                        },
+                        {
+                            "id": 132,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 10.99999999
+                        },
+                        {
+                            "id": 133,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 10.99999999
+                        },
+                        {
+                            "id": 135,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 9.99999998999998
+                        },
+                        {
+                            "id": 136,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 9.99999999
+                        },
+                        {
+                            "id": 138,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 8.99999998999998
+                        },
+                        {
+                            "id": 139,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 8.99999999
+                        },
+                        {
+                            "id": 141,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 7.99999998999998
+                        },
+                        {
+                            "id": 142,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 7.99999999
+                        },
+                        {
+                            "id": 144,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 6.99999998999998
+                        },
+                        {
+                            "id": 145,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 6.99999999
+                        },
+                        {
+                            "id": 147,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 5.99999998999998
+                        },
+                        {
+                            "id": 148,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 5.99999999
+                        },
+                        {
+                            "id": 150,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 4.99999998999998
+                        },
+                        {
+                            "id": 151,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 4.99999999
+                        },
+                        {
+                            "id": 153,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 3.99999998999998
+                        },
+                        {
+                            "id": 154,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 3.99999999
+                        },
+                        {
+                            "id": 156,
+                            "r": 0.01,
+                            "x": 97.5,
+                            "y": 2.99999998999998
+                        },
+                        {
+                            "id": 157,
+                            "r": 0.01,
+                            "x": 2.5,
+                            "y": 2.99999999
+                        }
+                    ],
+                    "midland": [
+                        {
+                            "x": 38.75,
+                            "y": 48.74999999
+                        },
+                        {
+                            "x": 98.75,
+                            "y": 48.74999999
+                        },
+                        {
+                            "x": 98.75,
+                            "y": 1.25000001
+                        },
+                        {
+                            "x": 1.25,
+                            "y": 1.250000010000012
+                        },
+                        {
+                            "x": 1.25,
+                            "y": 48.749999990000006
+                        }
+                    ],
+                    "midland_waypoints": null,
+                    "obstacles": [
+                        {
+                            "id": 2,
+                            "name": "pond",
+                            "shape": {
+                                "codec_version": 1,
+                                "data": {
+                                    "vertices": [
+                                        {
+                                            "x": 60.0,
+                                            "y": 30.0
+                                        },
+                                        {
+                                            "x": 70.0,
+                                            "y": 30.0
+                                        },
+                                        {
+                                            "x": 70.0,
+                                            "y": 34.0
+                                        },
+                                        {
+                                            "x": 60.0,
+                                            "y": 34.0
+                                        }
+                                    ]
+                                },
+                                "type": "polygon"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "connecting_paths": [],
+                    "coverage_paths": [
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 3.00000000000001,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 2.99999999999999,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 161,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                159,
+                                160
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 4.00000000000001,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 3.99999999999999,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 164,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                162,
+                                163
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 5.00000000000001,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 4.99999999999999,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 167,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                165,
+                                166
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 6.00000000000001,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 5.99999999999999,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 170,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                168,
+                                169
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 7.00000000000001,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 6.99999999999999,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 173,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                171,
+                                172
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 8.00000000000001,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 7.99999999999999,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 176,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                174,
+                                175
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 9.00000000000001,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 8.99999999999999,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 179,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                177,
+                                178
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 10.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 9.99999999999999,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 182,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                180,
+                                181
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 11.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 11.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 185,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                183,
+                                184
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 12.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 12.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 188,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                186,
+                                187
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 13.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 13.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 191,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                189,
+                                190
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 14.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 14.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 194,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                192,
+                                193
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 15.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 15.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 197,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                195,
+                                196
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 16.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 16.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 200,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                198,
+                                199
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 17.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 17.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 203,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                201,
+                                202
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 18.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 18.0,
+                                        "y": 61.1355741278731
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 206,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                204,
+                                205
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 18.0,
+                                        "y": 58.864425872127
+                                    },
+                                    {
+                                        "x": 18.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 209,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                207,
+                                208
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 19.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 19.0,
+                                        "y": 62.0711969724407
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 212,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                210,
+                                211
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 19.0,
+                                        "y": 57.9288030275593
+                                    },
+                                    {
+                                        "x": 19.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 215,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                213,
+                                214
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 20.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 20.0,
+                                        "y": 62.2998980788694
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 218,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                216,
+                                217
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 20.0,
+                                        "y": 57.7001019211306
+                                    },
+                                    {
+                                        "x": 20.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 221,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                219,
+                                220
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 21.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 21.0,
+                                        "y": 62.0710827833459
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 224,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                222,
+                                223
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 21.0,
+                                        "y": 57.9289172166541
+                                    },
+                                    {
+                                        "x": 21.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 227,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                225,
+                                226
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 22.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 22.0,
+                                        "y": 61.1355764255285
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 230,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                228,
+                                229
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 22.0,
+                                        "y": 58.8644235744715
+                                    },
+                                    {
+                                        "x": 22.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 233,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                231,
+                                232
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 23.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 23.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 236,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                234,
+                                235
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 24.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 24.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 239,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                237,
+                                238
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 25.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 25.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 242,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                240,
+                                241
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 26.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 26.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 245,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                243,
+                                244
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 27.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 27.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 248,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                246,
+                                247
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 28.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 28.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 251,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                249,
+                                250
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 29.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 29.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 254,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                252,
+                                253
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 30.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 30.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 257,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                255,
+                                256
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 31.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 31.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 260,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                258,
+                                259
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 32.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 32.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 263,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                261,
+                                262
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 33.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 33.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 266,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                264,
+                                265
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 34.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 34.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 269,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                267,
+                                268
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 35.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 35.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 272,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                270,
+                                271
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 36.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 36.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 275,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                273,
+                                274
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 37.0,
+                                        "y": 117.49999999
+                                    },
+                                    {
+                                        "x": 37.0,
+                                        "y": 50.00000001
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 278,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": -1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {}
+                            },
+                            "waypoints": [
+                                276,
+                                277
+                            ]
+                        }
+                    ],
+                    "coverage_waypoints": [
+                        {
+                            "id": 159,
+                            "r": 0.01,
+                            "x": 3.00000000000001,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 160,
+                            "r": 0.01,
+                            "x": 2.99999999999999,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 162,
+                            "r": 0.01,
+                            "x": 4.00000000000001,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 163,
+                            "r": 0.01,
+                            "x": 3.99999999999999,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 165,
+                            "r": 0.01,
+                            "x": 5.00000000000001,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 166,
+                            "r": 0.01,
+                            "x": 4.99999999999999,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 168,
+                            "r": 0.01,
+                            "x": 6.00000000000001,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 169,
+                            "r": 0.01,
+                            "x": 5.99999999999999,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 171,
+                            "r": 0.01,
+                            "x": 7.00000000000001,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 172,
+                            "r": 0.01,
+                            "x": 6.99999999999999,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 174,
+                            "r": 0.01,
+                            "x": 8.00000000000001,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 175,
+                            "r": 0.01,
+                            "x": 7.99999999999999,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 177,
+                            "r": 0.01,
+                            "x": 9.00000000000001,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 178,
+                            "r": 0.01,
+                            "x": 8.99999999999999,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 180,
+                            "r": 0.01,
+                            "x": 10.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 181,
+                            "r": 0.01,
+                            "x": 9.99999999999999,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 183,
+                            "r": 0.01,
+                            "x": 11.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 184,
+                            "r": 0.01,
+                            "x": 11.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 186,
+                            "r": 0.01,
+                            "x": 12.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 187,
+                            "r": 0.01,
+                            "x": 12.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 189,
+                            "r": 0.01,
+                            "x": 13.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 190,
+                            "r": 0.01,
+                            "x": 13.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 192,
+                            "r": 0.01,
+                            "x": 14.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 193,
+                            "r": 0.01,
+                            "x": 14.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 195,
+                            "r": 0.01,
+                            "x": 15.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 196,
+                            "r": 0.01,
+                            "x": 15.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 198,
+                            "r": 0.01,
+                            "x": 16.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 199,
+                            "r": 0.01,
+                            "x": 16.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 201,
+                            "r": 0.01,
+                            "x": 17.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 202,
+                            "r": 0.01,
+                            "x": 17.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 204,
+                            "r": 0.01,
+                            "x": 18.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 205,
+                            "r": 0.01,
+                            "x": 18.0,
+                            "y": 61.1355741278731
+                        },
+                        {
+                            "id": 207,
+                            "r": 0.01,
+                            "x": 18.0,
+                            "y": 58.864425872127
+                        },
+                        {
+                            "id": 208,
+                            "r": 0.01,
+                            "x": 18.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 210,
+                            "r": 0.01,
+                            "x": 19.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 211,
+                            "r": 0.01,
+                            "x": 19.0,
+                            "y": 62.0711969724407
+                        },
+                        {
+                            "id": 213,
+                            "r": 0.01,
+                            "x": 19.0,
+                            "y": 57.9288030275593
+                        },
+                        {
+                            "id": 214,
+                            "r": 0.01,
+                            "x": 19.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 216,
+                            "r": 0.01,
+                            "x": 20.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 217,
+                            "r": 0.01,
+                            "x": 20.0,
+                            "y": 62.2998980788694
+                        },
+                        {
+                            "id": 219,
+                            "r": 0.01,
+                            "x": 20.0,
+                            "y": 57.7001019211306
+                        },
+                        {
+                            "id": 220,
+                            "r": 0.01,
+                            "x": 20.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 222,
+                            "r": 0.01,
+                            "x": 21.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 223,
+                            "r": 0.01,
+                            "x": 21.0,
+                            "y": 62.0710827833459
+                        },
+                        {
+                            "id": 225,
+                            "r": 0.01,
+                            "x": 21.0,
+                            "y": 57.9289172166541
+                        },
+                        {
+                            "id": 226,
+                            "r": 0.01,
+                            "x": 21.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 228,
+                            "r": 0.01,
+                            "x": 22.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 229,
+                            "r": 0.01,
+                            "x": 22.0,
+                            "y": 61.1355764255285
+                        },
+                        {
+                            "id": 231,
+                            "r": 0.01,
+                            "x": 22.0,
+                            "y": 58.8644235744715
+                        },
+                        {
+                            "id": 232,
+                            "r": 0.01,
+                            "x": 22.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 234,
+                            "r": 0.01,
+                            "x": 23.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 235,
+                            "r": 0.01,
+                            "x": 23.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 237,
+                            "r": 0.01,
+                            "x": 24.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 238,
+                            "r": 0.01,
+                            "x": 24.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 240,
+                            "r": 0.01,
+                            "x": 25.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 241,
+                            "r": 0.01,
+                            "x": 25.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 243,
+                            "r": 0.01,
+                            "x": 26.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 244,
+                            "r": 0.01,
+                            "x": 26.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 246,
+                            "r": 0.01,
+                            "x": 27.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 247,
+                            "r": 0.01,
+                            "x": 27.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 249,
+                            "r": 0.01,
+                            "x": 28.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 250,
+                            "r": 0.01,
+                            "x": 28.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 252,
+                            "r": 0.01,
+                            "x": 29.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 253,
+                            "r": 0.01,
+                            "x": 29.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 255,
+                            "r": 0.01,
+                            "x": 30.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 256,
+                            "r": 0.01,
+                            "x": 30.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 258,
+                            "r": 0.01,
+                            "x": 31.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 259,
+                            "r": 0.01,
+                            "x": 31.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 261,
+                            "r": 0.01,
+                            "x": 32.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 262,
+                            "r": 0.01,
+                            "x": 32.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 264,
+                            "r": 0.01,
+                            "x": 33.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 265,
+                            "r": 0.01,
+                            "x": 33.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 267,
+                            "r": 0.01,
+                            "x": 34.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 268,
+                            "r": 0.01,
+                            "x": 34.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 270,
+                            "r": 0.01,
+                            "x": 35.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 271,
+                            "r": 0.01,
+                            "x": 35.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 273,
+                            "r": 0.01,
+                            "x": 36.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 274,
+                            "r": 0.01,
+                            "x": 36.0,
+                            "y": 50.00000001
+                        },
+                        {
+                            "id": 276,
+                            "r": 0.01,
+                            "x": 37.0,
+                            "y": 117.49999999
+                        },
+                        {
+                            "id": 277,
+                            "r": 0.01,
+                            "x": 37.0,
+                            "y": 50.00000001
+                        }
+                    ],
+                    "midland": [
+                        {
+                            "x": 38.75,
+                            "y": 48.75000001
+                        },
+                        {
+                            "x": 1.25,
+                            "y": 48.75000001000001
+                        },
+                        {
+                            "x": 1.25,
+                            "y": 118.74999999
+                        },
+                        {
+                            "x": 38.75,
+                            "y": 118.74999999
+                        }
+                    ],
+                    "midland_waypoints": null,
+                    "obstacles": [
+                        {
+                            "id": 1,
+                            "name": "boulder",
+                            "shape": {
+                                "codec_version": 1,
+                                "data": {
+                                    "center": {
+                                        "x": 20.0,
+                                        "y": 60.0
+                                    },
+                                    "radius": 0.8
+                                },
+                                "type": "circle"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "robot_home": {
+            "id": 1,
+            "r": 0.01,
+            "x": 0.5,
+            "y": -1.5
+        }
+    },
+    "path_settings": {
+        "max_curve_diff": 10.0,
+        "min_turn_radius": 0.3,
+        "robot_length": 1.8,
+        "robot_width": 1.2
+    },
+    "type": "path_planner_input"
+}

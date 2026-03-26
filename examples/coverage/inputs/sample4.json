@@ -1,0 +1,86 @@
+{
+    "codec_version": 1,
+    "map": {
+        "metadata": {
+            "codec_version": 1,
+            "name": "sample4",
+            "type": "marked",
+            "units": {
+                "angle": "radian",
+                "flow_rate": "m^3/s",
+                "length": "meter",
+                "speed": "m/s"
+            }
+        },
+        "fiducials": [],
+        "boundary": {
+            "codec_version": 1,
+            "data": {
+                "vertices": [
+                    {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    {
+                        "x": 170.0,
+                        "y": 0.0
+                    },
+                    {
+                        "x": 170.0,
+                        "y": 100.0
+                    },
+                    {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    {
+                        "x": 100.0,
+                        "y": 60.0
+                    },
+                    {
+                        "x": 50.0,
+                        "y": 60.0
+                    },
+                    {
+                        "x": 50.0,
+                        "y": 130.0
+                    },
+                    {
+                        "x": 0.0,
+                        "y": 130
+                    }
+                ]
+            },
+            "type": "polygon"
+        },
+        "field_access": {
+            "x": 2.5,
+            "y": 0.0,
+            "r": 0.01
+        },
+        "obstacles": [],
+        "origin": {
+            "alt": 210.0,
+            "lat": 12.212,
+            "lon": 17.1233
+        },
+        "overlays": [],
+        "path_layer": {
+            "coverage_regions": []
+        },
+        "robot_home": {
+            "x": 0.5,
+            "y": -1.5,
+            "r": 0.01
+        }
+    },
+    "coverage_settings": {
+        "guideline_angle": 0,
+        "hl_width": 2.5,
+        "inflation_radius": 0.01,
+        "free_corridor_radius": 1.5,
+        "pattern": "maximum_swath_length",
+        "row_spacing": 1.0
+    },
+    "type": "coverage_input"
+}

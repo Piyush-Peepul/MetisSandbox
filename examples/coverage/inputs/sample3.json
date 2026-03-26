@@ -1,0 +1,121 @@
+{
+    "codec_version": 1,
+    "map": {
+        "metadata": {
+            "codec_version": 1,
+            "name": "sample3",
+            "type": "marked",
+            "units": {
+                "angle": "radian",
+                "flow_rate": "m^3/s",
+                "length": "meter",
+                "speed": "m/s"
+            }
+        },
+        "fiducials": [],
+        "boundary": {
+            "codec_version": 1,
+            "data": {
+                "vertices": [
+                    {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    {
+                        "x": 100.0,
+                        "y": 0.0
+                    },
+                    {
+                        "x": 100.0,
+                        "y": 50.0
+                    },
+                    {
+                        "x": 40.0,
+                        "y": 50.0
+                    },
+                    {
+                        "x": 40.0,
+                        "y": 120.0
+                    },
+                    {
+                        "x": 0.0,
+                        "y": 120.0
+                    }
+                ]
+            },
+            "type": "polygon"
+        },
+        "field_access": {
+            "x": 2.5,
+            "y": 0.0,
+            "r": 0.01
+        },
+        "obstacles": [
+            {
+                "id": 1,
+                "name": "boulder",
+                "shape": {
+                    "codec_version": 1,
+                    "data": {
+                        "center": {
+                            "x": 20.0,
+                            "y": 60.0
+                        },
+                        "radius": 0.8
+                    },
+                    "type": "circle"
+                }
+            },
+            {
+                "id": 2,
+                "name": "pond",
+                "shape": {
+                    "codec_version": 1,
+                    "data": {
+                        "vertices": [
+                            {
+                                "x": 60.0,
+                                "y": 30.0
+                            },
+                            {
+                                "x": 70.0,
+                                "y": 30.0
+                            },
+                            {
+                                "x": 70.0,
+                                "y": 34.0
+                            },
+                            {
+                                "x": 60.0,
+                                "y": 34.0
+                            }
+                        ]
+                    },
+                    "type": "polygon"
+                }
+            }
+        ],
+        "origin": {
+            "alt": 210.0,
+            "lat": 12.212,
+            "lon": 17.1233
+        },
+        "overlays": [],
+        "path_layer": {
+            "coverage_regions": []
+        },
+        "robot_home": {
+            "x": 0.5,
+            "y": -1.5,
+            "r": 0.01
+        }
+    },
+    "coverage_settings": {
+        "hl_width": 2.5,
+        "inflation_radius": 0.01,
+        "free_corridor_radius": 1.5,
+        "pattern": "minimum_turns",
+        "row_spacing": 1.0
+    },
+    "type": "coverage_input"
+}

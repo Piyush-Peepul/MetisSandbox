@@ -1,0 +1,15 @@
+{
+    "id": 1,
+    "name": "pond",
+    "shape": {
+        "codec_version": 1,
+        "data": {
+            "center": {
+                "x": 9.0,
+                "y": 14.0
+            },
+            "radius": 0.5
+        },
+        "type": "circle"
+    }
+}

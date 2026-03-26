@@ -1,0 +1,384 @@
+{
+    "codec_version": 1,
+    "map": {
+        "boundary": {
+            "codec_version": 1,
+            "data": {
+                "vertices": [
+                    {
+                        "x": -1.0,
+                        "y": -1.0
+                    },
+                    {
+                        "x": 6.0,
+                        "y": -1.0
+                    },
+                    {
+                        "x": 6.0,
+                        "y": 6.0
+                    },
+                    {
+                        "x": -1.0,
+                        "y": 6.0
+                    }
+                ]
+            },
+            "type": "polygon"
+        },
+        "fiducials": [
+            {
+                "id": 1,
+                "x": -1.0,
+                "y": 0.5
+            },
+            {
+                "id": 2,
+                "x": 0.3,
+                "y": 0.8
+            }
+        ],
+        "field_access": {
+            "id": 2,
+            "r": 0.05,
+            "x": 5.0,
+            "y": 0.0
+        },
+        "metadata": {
+            "codec_version": 1,
+            "headland_width": -1.0,
+            "inflation_radius": -1.0,
+            "name": "test_map",
+            "row_spacing": -1.0,
+            "type": "complete",
+            "units": {
+                "angle": "radian",
+                "flow_rate": "m^3/s",
+                "length": "meter",
+                "speed": "m/s"
+            }
+        },
+        "obstacles": null,
+        "origin": {
+            "alt": 210.0,
+            "lat": 12.212,
+            "lon": 17.1233
+        },
+        "overlays": [
+            {
+                "id": 1,
+                "motion_constraints": {
+                    "enabled": true,
+                    "prohibited": [
+                        "stop"
+                    ],
+                    "speed_limit_mps": 0.4
+                },
+                "name": "zone1",
+                "operation_constraints": {
+                    "modes": {
+                        "spray": "off",
+                        "weeding": "on"
+                    },
+                    "scalars": {
+                        "boom_height": 1.7
+                    }
+                },
+                "shape": {
+                    "codec_version": 1,
+                    "data": {
+                        "vertices": [
+                            {
+                                "x": 1.0,
+                                "y": 4.1
+                            },
+                            {
+                                "x": 1.1,
+                                "y": 4.1
+                            },
+                            {
+                                "x": 1.1,
+                                "y": 4.0
+                            },
+                            {
+                                "x": 1.0,
+                                "y": 4.0
+                            }
+                        ]
+                    },
+                    "type": "polygon"
+                }
+            }
+        ],
+        "path_layer": {
+            "coverage_regions": [
+                {
+                    "connecting_paths": [
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": {
+                                    "center": {
+                                        "x": 5.0,
+                                        "y": 2.5
+                                    },
+                                    "endAngle": 3.141592653589793,
+                                    "radius": 2.5,
+                                    "startAngle": -3.141592653589793
+                                },
+                                "type": "circular_arc"
+                            },
+                            "id": 11,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": null,
+                                "speed_limit_mps": 0.6
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {
+                                    "boom_height": 2.0
+                                }
+                            },
+                            "waypoints": [
+                                2,
+                                3
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": {
+                                    "center": {
+                                        "x": 0.0,
+                                        "y": 2.5
+                                    },
+                                    "endAngle": -3.141592653589793,
+                                    "radius": 2.5,
+                                    "startAngle": 3.141592653589793
+                                },
+                                "type": "circular_arc"
+                            },
+                            "id": 12,
+                            "motion_constraints": {
+                                "enabled": false,
+                                "prohibited": null,
+                                "speed_limit_mps": 0.8
+                            },
+                            "operation_constraints": {
+                                "modes": {},
+                                "scalars": {
+                                    "boom_height": 2.3
+                                }
+                            },
+                            "waypoints": [
+                                4,
+                                1
+                            ]
+                        }
+                    ],
+                    "coverage_paths": [
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    {
+                                        "x": 5.0,
+                                        "y": 0.0
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 9,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": [
+                                    "reverse"
+                                ],
+                                "speed_limit_mps": 1.2
+                            },
+                            "operation_constraints": {
+                                "modes": {
+                                    "spray": "off"
+                                },
+                                "scalars": {
+                                    "boom_height": 1.2
+                                }
+                            },
+                            "waypoints": [
+                                1,
+                                2
+                            ]
+                        },
+                        {
+                            "curve": {
+                                "codec_version": 1,
+                                "data": [
+                                    {
+                                        "x": 5.0,
+                                        "y": 5.0
+                                    },
+                                    {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    }
+                                ],
+                                "type": "line"
+                            },
+                            "id": 10,
+                            "motion_constraints": {
+                                "enabled": true,
+                                "prohibited": [
+                                    "stop"
+                                ],
+                                "speed_limit_mps": 1.0
+                            },
+                            "operation_constraints": {
+                                "modes": {
+                                    "spray": "on"
+                                },
+                                "scalars": {
+                                    "boom_height": 1.2,
+                                    "spray_rate": 0.03
+                                }
+                            },
+                            "waypoints": [
+                                3,
+                                4
+                            ]
+                        }
+                    ],
+                    "coverage_waypoints": [
+                        {
+                            "id": 1,
+                            "r": 0.05,
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        {
+                            "id": 2,
+                            "r": 0.05,
+                            "x": 5.0,
+                            "y": 0.0
+                        },
+                        {
+                            "id": 3,
+                            "r": 0.05,
+                            "x": 5.0,
+                            "y": 5.0
+                        },
+                        {
+                            "id": 4,
+                            "r": 0.05,
+                            "x": 0.0,
+                            "y": 5.0
+                        }
+                    ],
+                    "midland": [
+                        {
+                            "x": 0.5,
+                            "y": 0.5
+                        },
+                        {
+                            "x": 4.5,
+                            "y": 0.5
+                        },
+                        {
+                            "x": 4.5,
+                            "y": 4.5
+                        },
+                        {
+                            "x": 0.5,
+                            "y": 4.5
+                        }
+                    ],
+                    "midland_waypoints": [
+                        {
+                            "id": 5,
+                            "r": 0.05,
+                            "x": 2.5,
+                            "y": 2.5
+                        },
+                        {
+                            "id": 6,
+                            "r": 0.05,
+                            "x": 4.0,
+                            "y": 4.0
+                        },
+                        {
+                            "id": 7,
+                            "r": 0.05,
+                            "x": 1.0,
+                            "y": 4.0
+                        },
+                        {
+                            "id": 8,
+                            "r": 0.05,
+                            "x": 4.0,
+                            "y": 1.0
+                        }
+                    ],
+                    "obstacles": [
+                        {
+                            "id": 0,
+                            "name": "pond",
+                            "shape": {
+                                "codec_version": 1,
+                                "data": {
+                                    "center": {
+                                        "x": 1.0,
+                                        "y": 0.8
+                                    },
+                                    "radius": 0.3
+                                },
+                                "type": "circle"
+                            }
+                        },
+                        {
+                            "id": 1,
+                            "name": "transformer",
+                            "shape": {
+                                "codec_version": 1,
+                                "data": {
+                                    "vertices": [
+                                        {
+                                            "x": 3.0,
+                                            "y": 3.1
+                                        },
+                                        {
+                                            "x": 3.1,
+                                            "y": 3.1
+                                        },
+                                        {
+                                            "x": 3.1,
+                                            "y": 3.0
+                                        },
+                                        {
+                                            "x": 3.0,
+                                            "y": 3.0
+                                        }
+                                    ]
+                                },
+                                "type": "polygon"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "robot_home": {
+            "id": 1,
+            "r": 0.05,
+            "x": 0.0,
+            "y": 0.0
+        }
+    },
+    "mission": {
+        "description": "This is a test mission.",
+        "name": "Test Mission"
+    },
+    "type": "mission_planner_input"
+}

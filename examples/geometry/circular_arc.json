@@ -1,0 +1,13 @@
+{
+  "codec_version": 1,
+  "data": {
+      "center": {
+          "x": 0.8152631010491886,
+          "y": 18.184736908950814
+      },
+      "endAngle": 2.586037098034237,
+      "radius": 0.3,
+      "startAngle": 2.126351882350452
+  },
+  "type": "circular_arc"
+}
