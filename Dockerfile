@@ -26,6 +26,8 @@ RUN apt-get update && apt-get install -y \
 RUN pip3 install gcovr
 
 # Build Fields2Cover (same flags as devcontainer)
+# After install, collect all bundled .so files (OR-Tools, steering_functions, etc.)
+# into /usr/local/lib so they can be copied cleanly to the runtime stage.
 RUN git clone https://github.com/Fields2Cover/Fields2Cover.git /Fields2Cover \
     && cd /Fields2Cover \
     && mkdir build \
@@ -38,7 +40,9 @@ RUN git clone https://github.com/Fields2Cover/Fields2Cover.git /Fields2Cover \
         -DCMAKE_EXE_LINKER_FLAGS="-lstdc++fs" \
         .. \
     && make -j$(nproc) \
-    && make install
+    && make install \
+    && find /Fields2Cover/build/_deps -name "*.so*" -exec cp -P {} /usr/local/lib/ \; \
+    && ldconfig
 
 # ─── Stage 2: Runtime image ───────────────────────────────────────────────────
 FROM ubuntu:22.04
@@ -61,9 +65,8 @@ RUN apt-get update && apt-get install -y \
     ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
-# Copy Fields2Cover and OR-Tools shared libraries from build stage
-COPY --from=f2c-builder /usr/local/lib/libFields2Cover* /usr/local/lib/
-COPY --from=f2c-builder /Fields2Cover/build/_deps/ortools-src/lib/*.so* /usr/local/lib/
+# Copy all libs installed by Fields2Cover (including bundled deps)
+COPY --from=f2c-builder /usr/local/lib/ /usr/local/lib/
 RUN ldconfig
 
 # Install Node.js 18 (matches devcontainer)
