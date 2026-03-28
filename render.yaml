@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: metis-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: standard          # needs enough RAM to load native addon + Fields2Cover
+    envVars:
+      - key: PORT
+        value: 10000        # Render expects the app to listen on $PORT (10000 by default)
+      - key: NODE_ENV
+        value: production
+    healthCheckPath: /health
+    autoDeploy: true

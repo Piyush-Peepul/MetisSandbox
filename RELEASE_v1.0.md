@@ -42,7 +42,7 @@ Metis provides a modular three-stage planning pipeline:
   - Distance minimizing (fuel/battery efficient)
   - Turns minimizing (mechanical wear reduction)
 - Greedy approach ensuring efficient swath selection
-- Note: Currently only the distance minimizing planner is available. The others planners may be dropped from devlopment plan if no need is felt.
+- Note: Currently only the distance minimizing planner is available. The others planners may be dropped from development plan if no need is felt.
 - Output: Ordered mission plan with traversal sequence
 
 - Note: All the intermediate results are hidden while using Node.js addon APIs. Only the end result i.e. a complete map with coverage and transition paths along with sequence of coverate path (swath) ids defining mission is returned.
