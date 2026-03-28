@@ -61,8 +61,9 @@ RUN apt-get update && apt-get install -y \
     ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
-# Copy Fields2Cover shared library from build stage
+# Copy Fields2Cover and OR-Tools shared libraries from build stage
 COPY --from=f2c-builder /usr/local/lib/libFields2Cover* /usr/local/lib/
+COPY --from=f2c-builder /Fields2Cover/build/_deps/ortools-src/lib/*.so* /usr/local/lib/
 RUN ldconfig
 
 # Install Node.js 18 (matches devcontainer)
