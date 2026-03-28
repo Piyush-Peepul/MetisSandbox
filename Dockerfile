@@ -20,6 +20,7 @@ RUN apt-get update && apt-get install -y \
     libgeos-dev \
     nlohmann-json3-dev \
     libyaml-cpp-dev \
+    swig \
     && rm -rf /var/lib/apt/lists/*
 
 RUN pip3 install gcovr
